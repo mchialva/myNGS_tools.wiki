@@ -8,4 +8,4 @@ The script needs fqgrep (https://github.com/indraniel/fqgrep) to be installed.
 
 Rscript commandline Usage:
 
-`Rscript reorient_PE_reads.R path_to_R1 path_to_R2 fw_primer rev_primer primer_mismatch output_dir barcode_length nthreads`
+`Rscript reorient_PE_reads.R path_to_R1 path_to_R2 fw_primer rev_primer fw_primer_mismatch rev_primer_mismatch output_dir barcode_length nthreads`
