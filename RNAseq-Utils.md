@@ -11,3 +11,6 @@ A modified version of GOCircle function from  GOPlot package (http://cran.r-proj
 
 GOCircleR(data, title, nsub, rad1, rad2, table.legend = T, zsc.col, 
 lfc.col, label.size, label.fontface, lab.wrap, trunc.width)
+
+###### deseq2david and goseq2david
+Convert DEseq2/goseq results output into DAVID format for GOPlot compatibility.
