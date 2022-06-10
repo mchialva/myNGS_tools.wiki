@@ -1,5 +1,7 @@
 # RNAseq Utils
 Scripts for manipulating functional enrichments, DEGs list and to visualize RNAseq data.
+If you use these scripts please cite this paper:
+https://onlinelibrary.wiley.com/doi/full/10.1111/tpj.15578
 
 ##### add_genes2GO
 Add DEGs IDs to GOseq enrichment output. DEGs ID colnames must be "id"
